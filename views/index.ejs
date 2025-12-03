@@ -1,11 +1,21 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title><%= title %></title>
-    <link rel='stylesheet' href='/stylesheets/style.css' />
-  </head>
-  <body>
-    <h1><%= title %></h1>
-    <p>Welcome to <%= title %></p>
-  </body>
-</html>
+<%- include('partials/header') %>
+
+    <h2 class="titulo-pagina">
+        Pokémon Registrados <%= titulo ? '- ' + titulo : '' %>
+    </h2>
+
+    <div class="rejilla-pokemon">
+        <% pokemons.forEach(poke => { %>
+            <article class="tarjeta">
+                <a href="/pokemon/<%= poke.id %>">
+                    <img src="<%= poke.imagen %>" alt="<%= poke.nombre %>" class="imagen-tarjeta">
+                    <div class="datos-tarjeta">
+                        <span class="numero-pokedex">#<%= poke.id %></span>
+                        <h3 class="nombre-pokemon"><%= poke.nombre %></h3>
+                    </div>
+                </a>
+            </article>
+        <% }) %>
+    </div>
+
+<%- include('partials/footer') %>

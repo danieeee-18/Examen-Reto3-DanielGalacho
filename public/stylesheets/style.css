@@ -1,8 +1,122 @@
-body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+@import "normalize.css";
+@import "theme.css";
+@import "components.css";
+
+
+.contenedor {
+    max-width: var(--max-width-page);
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    flex: 1; 
+    box-sizing: border-box;
 }
 
-a {
-  color: #00B7FF;
+/* CABECERA */
+.cabecera {
+    background-image: url('https://images.pexels.com/photos/7708409/pexels-photo-7708409.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 12rem; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+
+.contenido-cabecera {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+}
+
+.contenido-cabecera h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.contenido-cabecera p {
+    font-size: 1.5rem; 
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+/* titulos de pagina */
+.titulo-pagina {
+    text-align: center;
+    margin-top: 30px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* === DETALLE POKEMON === */
+.detalle-pokemon {
+    background: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.detalle-pokemon h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.detalle-numero {
+    font-size: 1.5rem;
+    color: #666; 
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contenedor-tipos {
+    margin-bottom: 30px;
+}
+
+.texto-tipos {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #444;
+}
+
+.imagen-principal {
+    max-width: 100%;
+    width: 400px; 
+    height: auto;
+    display: block;
+    margin: 0 auto 30px;
+    object-fit: contain;
+}
+
+.descripcion-pokemon {
+    text-align: left;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contenedor-volver {
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.enlace-volver {
+    color: var(--nav-bg); 
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+
+
+footer#pie {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
 }

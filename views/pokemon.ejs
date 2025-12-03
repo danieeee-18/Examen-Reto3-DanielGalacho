@@ -1,0 +1,31 @@
+<%- include('partials/header') %>
+
+<article class="detalle-pokemon">
+    
+    <h1><%= pokemon.nombre %></h1>
+    
+    <span class="detalle-numero">
+        #<%= pokemon.id %>
+    </span>
+    
+    <div class="contenedor-tipos">
+        <span class="texto-tipos">
+            <%= pokemon.tipo.join(', ') %>
+        </span>
+    </div>
+
+    <img src="<%= pokemon.imagen %>" alt="<%= pokemon.nombre %>" class="imagen-principal">
+
+    <div class="descripcion-pokemon">
+        <%- pokemon.descripcion %>
+    </div>
+
+    <div class="contenedor-volver">
+        <a href="/" class="enlace-volver">
+            Volver a la PokéDex
+        </a>
+    </div>
+
+</article>
+
+<%- include('partials/footer') %>

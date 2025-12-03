@@ -1,0 +1,90 @@
+/*  MENÚ DE NAVEGACIÓN */
+nav#menu-principal {
+    background-color: var(--nav-bg);
+    width: 100%;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+nav#menu-principal ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav#menu-principal a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    padding: 8px 15px; 
+    border-radius: 20px;
+}
+
+
+nav#menu-principal a:hover {
+    background-color: #FFDE00; 
+    color: #3B4CCA;            
+}
+
+.rejilla-pokemon {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.tarjeta {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    text-align: left;
+    border: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+
+
+.tarjeta a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.imagen-tarjeta {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background-color: #ffffff; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.datos-tarjeta {
+    padding: 15px;
+}
+
+.numero-pokedex {
+    color: #888;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.nombre-pokemon {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #333;
+    font-weight: bold;
+}
